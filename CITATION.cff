@@ -6,7 +6,6 @@ authors:
   - family-names: Shukurzade
     given-names: Ulvi
 repository-code: "https://github.com/UlviShukurzade/vlm-diagram-eval"
-license: MIT
 version: 0.1.0
 abstract: >-
   Evaluates how faithfully vision-language models transcribe technical diagrams.

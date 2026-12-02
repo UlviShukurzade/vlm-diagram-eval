@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/UlviShukurzade/vlm-diagram-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/UlviShukurzade/vlm-diagram-eval/actions/workflows/ci.yml)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: all rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey.svg)](LICENSE)
 
 **Vision-language models read photographs well. Diagrams are a different problem — and this
 measures exactly where they break.**
@@ -183,6 +183,9 @@ Figures in [`docs/figures/`](docs/figures), LaTeX tables in [`docs/tables/`](doc
 
 ## Quickstart
 
+> The code is public to read, not to use. Running, copying or changing it needs written
+> permission (see [License](#license)); to ask, write to info@sapideus.com.
+
 ```bash
 git clone https://github.com/UlviShukurzade/vlm-diagram-eval.git
 cd vlm-diagram-eval
@@ -283,7 +286,9 @@ Repository structure, test suite, and documentation were developed with AI assis
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+All rights reserved — see [LICENSE](LICENSE). The code is public so you can read it alongside the
+thesis and cite it. Using, running, copying or changing it needs written permission; to ask, write
+to info@sapideus.com.
 
 `vendor/mermaid.min.js` is a third-party build of [Mermaid](https://github.com/mermaid-js/mermaid),
-also MIT, attributed in [`vendor/README.md`](vendor/README.md).
+which keeps its own MIT licence, attributed in [`vendor/README.md`](vendor/README.md).

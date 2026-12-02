@@ -35,5 +35,5 @@ distributed under the MIT Licence:
     FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 
 The minified bundle carries no licence header of its own, so it is reproduced here
-to satisfy the MIT attribution requirement. The MIT licence on this repository
-covers the project's own code, not this vendored dependency.
+to satisfy the MIT attribution requirement. The rest of this repository is all rights reserved
+(see [`../LICENSE`](../LICENSE)); that does not apply to this vendored dependency, which stays MIT.

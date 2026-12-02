@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Evaluating how faithfully vision-language models transcribe technical diagrams, by parsing their Mermaid output into graphs and scoring structural similarity."
 readme = "README.md"
 requires-python = ">=3.12, <4"
-license = { text = "MIT" }
+license = { text = "Proprietary. All rights reserved. See LICENSE." }
 authors = [{ name = "Ulvi Shukurzade", email = "ulvi.shukurzade@gmail.com" }]
 keywords = ["mermaid", "diagrams", "graph-similarity", "vision-language-models", "evaluation"]
 
