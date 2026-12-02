@@ -84,7 +84,7 @@ The second diagram describes a business that ships before it gets paid. Now scor
 | Metric | Score | Verdict |
 |---|---|---|
 | `UndirectedSpectralSimilarity` | **1.000** | perfect — completely blind to it |
-| `DirectedSpectralSimilarity` | 0.993 | a 0.7% penalty for inverting the logic |
+| `DirectedSpectralSimilarity` | 0.993 | barely moves — a completely different graph on the same four nodes (every step pointing at *Customer notified*) still scores 0.991 |
 | `WLSimilarityGrakel` | 0.500 | catches it |
 | `DirectedErrorEvaluator` | `flipped = 1` | names it exactly |
 
